@@ -25,3 +25,65 @@ STATEFULL
 Navegação - no min 4 páginas - consumir API - firebase 
 
 flutter dev tools 
+
+
+Código com o gatito 
+
+
+import 'package:flutter/material.dart';
+
+class Loginpage extends StatefulWidget {
+  const Loginpage({super.key});
+
+  @override
+  State<Loginpage> createState() => _LoginpageState();
+}
+
+class _LoginpageState extends State<Loginpage> {
+  @override
+  Widget build(BuildContext context) {
+    return  Scaffold(
+      appBar: AppBar(
+
+        title: Text(
+          'Gatito',
+          style: TextStyle(color: Color.fromARGB(0, 22, 133, 127)),
+        ),
+      ),
+      body: SingleChildScrollView(
+        child: Image.network(
+          'https://marketplace.canva.com/MADAUzWiF5E/1/thumbnail_large-1/canva-kitten-MADAUzWiF5E.jpg',
+          loadingBuilder: (context, child, loadingProgress) {
+            if (loadingProgress == null) return child;
+            return CircularProgressIndicator();
+          },
+          errorBuilder: (context, error, stackTrace) {
+            return Icon(Icons.error);
+          },
+        ),
+
+      ),
+     
+    );
+  }
+}
+
+
+
+-----------------
+
+
+  for (var entry in colors.entries)
+              Container(
+                margin: const EdgeInsets.all(20),
+                width: 60,
+                child: ElevatedButton(
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: entry.value,
+                    minimumSize: const Size(300, 60),
+                  ),
+                  child: Text(entry.key),
+                  onPressed: () => _setColor(
+                      entry.key, entry.value),
+                ),
+                
