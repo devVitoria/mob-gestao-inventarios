@@ -2,7 +2,14 @@
     <application
         android:label="flutter_application_1"
         android:name="${applicationName}"
-        android:icon="@mipmap/ic_launcher">
+        android:icon="@mipmap/ic_launcher"
+        android:name="com.google.android.geo.API_KEY">
+        
+
+    <!-- sua chave de API do Google Maps -->
+    <meta-data
+        android:name="com.google.android.geo.API_KEY"
+        android:value="AIzaSyCPk4rIlVQ4JKaNU9EqpLEwGlEnxi5NHhE" />
         <activity
             android:name=".MainActivity"
             android:exported="true"
